@@ -3,4 +3,4 @@
 Hello world
 
 ### Further information
-Mail me here
+[Mail me here](Contact)
